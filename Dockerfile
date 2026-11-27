@@ -1,6 +1,6 @@
 FROM jetty:12.0-jre21-eclipse-temurin
 
-ARG DIGILIB_VERSION_URL="https://github.com/robcast/digilib/releases/download/release-2.13.0/digilib-webapp-2.13.0.war"
+ARG DIGILIB_VERSION_URL="https://github.com/robcast/digilib/releases/download/release-2.13.1/digilib-webapp-2.13.1.war"
 
 ENV JETTY_WEBAPPS=${JETTY_BASE}/webapps
 
